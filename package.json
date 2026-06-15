@@ -1,0 +1,12 @@
+{
+  "name": "content-gate-demo",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Isolated demonstration of the @ariada-org/content-policy content-gate running as a GitHub Action on pull requests.",
+  "license": "EUPL-1.2",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=22",
+    "pnpm": ">=9.15"
+  }
+}
