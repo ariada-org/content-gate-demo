@@ -6,3 +6,8 @@ touches clean content like this passes the content-gate check.
 
 Web accessibility standards referenced here — WCAG, EAA, GDPR — are on the
 gate's allowlist and never trip a finding.
+
+## Addendum
+
+A second clean paragraph added by a pull request. Still nothing forbidden —
+the content-gate check passes on this change.
